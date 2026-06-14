@@ -1,0 +1,271 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+        135deg,
+        #07111F,
+        #0A1628,
+        #091827
+    );
+
+    color:white;
+
+    min-height:100vh;
+}
+
+/* HEADER */
+
+.topbar{
+
+    height:90px;
+
+    padding:0 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.logo-icon{
+
+    width:60px;
+    height:60px;
+
+    border-radius:15px;
+
+    border:2px solid #00D4FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#00D4FF;
+
+    font-weight:bold;
+}
+
+.logo-title span{
+
+    color:#00D4FF;
+}
+
+.user-area i{
+
+    color:#00D4FF;
+}
+
+/* MENU */
+
+.navbar-devcard{
+
+    display:flex;
+
+    gap:20px;
+
+    padding:20px 40px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar-devcard a{
+
+    text-decoration:none;
+
+    color:#AAB8C5;
+
+    transition:.3s;
+}
+
+.navbar-devcard a:hover{
+
+    color:#00D4FF;
+}
+
+.navbar-devcard .active{
+
+    color:#00D4FF;
+
+    font-weight:600;
+}
+
+/* CONTAINER */
+
+.container-page{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px;
+}
+
+/* CARDS ESTATÍSTICAS */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin-bottom:30px;
+}
+
+.stat-card{
+
+    background:
+    rgba(10,20,35,.88);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.stat-card i{
+
+    font-size:2rem;
+
+    color:#00D4FF;
+
+    margin-bottom:10px;
+}
+
+.stat-card h2{
+
+    font-size:2rem;
+}
+
+/* ADM */
+
+.admin-card{
+
+    background:
+    rgba(10,20,35,.88);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(0,212,255,.15);
+
+    margin-bottom:30px;
+}
+
+.admin-card h2{
+
+    color:#00D4FF;
+
+    margin-bottom:20px;
+}
+
+.actions-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.actions-grid button{
+
+    background:#00D4FF;
+
+    color:#07111F;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.actions-grid button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 20px rgba(0,212,255,.35);
+}
+
+/* RELACIONAMENTO */
+
+.relationship-card{
+
+    background:
+    rgba(10,20,35,.88);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.relationship-card h2{
+
+    color:#00D4FF;
+
+    margin-bottom:20px;
+}
+
+.relationship-box{
+
+    text-align:center;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:
+    rgba(0,212,255,.05);
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.relationship-box h3{
+
+    color:#00D4FF;
+
+    margin-bottom:15px;
+}
+
+.relationship-box p{
+
+    margin-bottom:10px;
+}

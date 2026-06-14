@@ -1,0 +1,205 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+/* ==========================================
+   BODY
+========================================== */
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #1F1811,
+        #2B2117,
+        #17120D
+    );
+
+    color:#E8D9B5;
+}
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+.devnote-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    margin-bottom:50px;
+}
+
+.icon{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:20px;
+
+    border:2px solid #B88A44;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2.5rem;
+
+    color:#D8A85B;
+
+    background:
+    rgba(184,138,68,.08);
+}
+
+.devnote-header h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+    color:#D8A85B;
+}
+
+.devnote-header p{
+
+    color:#BDA882;
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.note-card{
+
+    background:
+    rgba(255,255,255,.03);
+
+    border:1px solid rgba(216,168,91,.20);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    backdrop-filter:blur(10px);
+}
+
+.note-number{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:10px;
+
+    background:
+    rgba(216,168,91,.12);
+
+    color:#D8A85B;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+}
+
+.note-card h3{
+
+    color:white;
+
+    margin-bottom:10px;
+}
+
+.note-card p{
+
+    color:#C9B28B;
+
+    line-height:1.8;
+}
+
+/* ==========================================
+   FUTURAS ETAPAS
+========================================== */
+
+.future ul{
+
+    margin-top:15px;
+
+    padding-left:20px;
+}
+
+.future li{
+
+    margin-bottom:10px;
+
+    color:#D7C19C;
+}
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media(max-width:768px){
+
+    .devnote-header{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .devnote-header h1{
+
+        font-size:2.2rem;
+    }
+}
+
+/* ==========================================
+   BOTÃO VOLTAR
+========================================== */
+
+.back-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    color:#D8A85B;
+
+    margin-bottom:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.back-button:hover{
+
+    color:#F0C47A;
+
+    transform:translateX(-3px);
+}

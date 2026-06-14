@@ -1,0 +1,341 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+        135deg,
+        #07111F,
+        #0A1628,
+        #091827
+    );
+
+    color:white;
+
+    min-height:100vh;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.topbar{
+
+    height:90px;
+
+    padding:0 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.logo-icon{
+
+    width:60px;
+    height:60px;
+
+    border-radius:15px;
+
+    border:2px solid #00D4FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#00D4FF;
+
+    font-weight:bold;
+}
+
+.logo-title span{
+
+    color:#00D4FF;
+}
+
+.user-area i{
+
+    color:#00D4FF;
+}
+
+/* ==========================================
+   MENU
+========================================== */
+
+.navbar-devcard{
+
+    display:flex;
+
+    gap:20px;
+
+    padding:20px 40px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar-devcard a{
+
+    text-decoration:none;
+
+    color:#AAB8C5;
+
+    transition:.3s;
+}
+
+.navbar-devcard a:hover{
+
+    color:#00D4FF;
+}
+
+.navbar-devcard .active{
+
+    color:#00D4FF;
+
+    font-weight:600;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container-page{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.form-card,
+.table-card{
+
+    background:
+    rgba(10,20,35,.88);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    border:1px solid rgba(0,212,255,.15);
+
+    backdrop-filter:blur(10px);
+}
+
+.form-card h2,
+.table-card h2{
+
+    color:#00D4FF;
+
+    margin-bottom:25px;
+}
+
+/* ==========================================
+   FORMULÁRIO
+========================================== */
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:20px;
+}
+
+.form-group label{
+
+    margin-bottom:8px;
+
+    font-weight:500;
+}
+
+.form-group input,
+.form-group select{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:white;
+
+    color:#111;
+
+    outline:none;
+}
+
+/* ==========================================
+   BOTÃO PRINCIPAL
+========================================== */
+
+.btn-devcard{
+
+    background:#00D4FF;
+
+    color:#07111F;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn-devcard:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 20px rgba(0,212,255,.35);
+}
+
+/* ==========================================
+   TABELA
+========================================== */
+
+.table-card{
+
+    overflow-x:auto;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+th{
+
+    text-align:left;
+
+    padding:15px;
+
+    color:#00D4FF;
+
+    border-bottom:1px solid rgba(255,255,255,.10);
+}
+
+td{
+
+    padding:15px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+/* ==========================================
+   BOTÕES DE AÇÃO
+========================================== */
+
+.btn-edit{
+
+    background:#00D4FF;
+
+    color:#07111F;
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-right:8px;
+
+    transition:.3s;
+}
+
+.btn-edit:hover{
+
+    opacity:.85;
+}
+
+.btn-delete{
+
+    background:#dc3545;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn-delete:hover{
+
+    opacity:.85;
+}
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media(max-width:768px){
+
+    .topbar{
+
+        padding:20px;
+
+        flex-direction:column;
+
+        height:auto;
+    }
+
+    .navbar-devcard{
+
+        flex-wrap:wrap;
+
+        padding:20px;
+    }
+
+    .container-page{
+
+        padding:20px;
+    }
+
+}

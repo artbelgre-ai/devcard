@@ -1,0 +1,304 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+        135deg,
+        #07111F,
+        #0A1628,
+        #091827
+    );
+
+    color:white;
+
+    min-height:100vh;
+}
+
+.topbar{
+
+    height:90px;
+
+    padding:0 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.logo-icon{
+
+    width:60px;
+    height:60px;
+
+    border-radius:15px;
+
+    border:2px solid #00D4FF;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#00D4FF;
+
+    font-weight:bold;
+}
+
+.logo-title span{
+    color:#00D4FF;
+}
+
+.user-area i{
+    color:#00D4FF;
+}
+
+.navbar-devcard{
+
+    display:flex;
+
+    gap:20px;
+
+    padding:20px 40px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar-devcard a {
+
+    text-decoration:none;
+
+    color:#AAB8C5;
+
+    transition:.3s;
+}
+
+.navbar-devcard a:hover {
+
+    color:#00D4FF;
+}
+
+.perfil-container{
+
+    padding:40px;
+}
+
+.perfil-card{
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:center;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:
+    rgba(10,20,35,.88);
+
+    margin-bottom:30px;
+}
+
+.perfil-avatar{
+
+    width:140px;
+    height:140px;
+
+    border-radius:25px;
+
+    border:2px solid #00D4FF;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+.perfil-avatar i{
+
+    font-size:4rem;
+
+    color:#00D4FF;
+}
+
+.perfil-badges{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+}
+
+.perfil-badges span{
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    background:
+    rgba(0,212,255,.08);
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.info-card{
+
+    background:
+    rgba(10,20,35,.88);
+
+    padding:25px;
+
+    border-radius:25px;
+
+    margin-bottom:25px;
+}
+
+.info-card h2{
+
+    color:#00D4FF;
+
+    margin-bottom:15px;
+}
+
+.tech-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(120px,1fr));
+
+    gap:15px;
+}
+
+.tech-card{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    background:
+    rgba(0,212,255,.05);
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.course-list{
+
+    padding-left:20px;
+}
+
+/* ==========================================
+   INFORMAÇÕES PROFISSIONAIS
+========================================== */
+
+.professional-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+}
+
+.professional-item{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:flex-start;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    background:
+    rgba(0,212,255,.04);
+
+    border:1px solid rgba(0,212,255,.10);
+}
+
+.professional-item i{
+
+    font-size:1.5rem;
+
+    color:#00D4FF;
+}
+
+/* ==========================================
+   ESTATÍSTICAS
+========================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+}
+
+.stats-card{
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:
+    rgba(0,212,255,.05);
+
+    border:1px solid rgba(0,212,255,.15);
+}
+
+.stats-card i{
+
+    font-size:2rem;
+
+    color:#00D4FF;
+
+    margin-bottom:10px;
+}
+
+.stats-card h3{
+
+    font-size:2rem;
+
+    margin-bottom:5px;
+}
+
+.stats-card p{
+
+    color:#AAB8C5;
+
+    margin:0;
+}
+
